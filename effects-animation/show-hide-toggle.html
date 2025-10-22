@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"
+        integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+
+    <script>
+        $(document).ready(function () {
+
+            //hide
+            $("#hideBtn").click(function () {
+                $("#para").hide();
+            })
+
+            //show
+            $("#showBtn").click(function () {
+                $("#para").show();
+
+            })
+
+            //toggle
+            $("#toggleBtn").click(function () {
+                $("#para").toggle();
+            })
+        })
+    </script>
+</head>
+
+<body>
+    <p id="para">hi students...</p>
+    <button id="hideBtn">hideBtn</button>
+    <button id="showBtn">showBtn</button>
+    <button id="toggleBtn">toggleBtn</button>
+</body>
+
+</html>

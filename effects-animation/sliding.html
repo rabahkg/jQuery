@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"
+        integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+
+         <script>
+        $(document).ready(function (){
+           //fade in
+            $("#slideup").click(function(){
+                $("#menu").slideUp();
+
+            })  
+            $("#slidedown").click(function(){
+                $("#menu").slideDown();
+
+            }) 
+            $("#slidetoggle").click(function(){
+                $("#menu").slideToggle();
+
+            }) 
+
+        })
+    </script>
+</head>
+
+<body>
+ <div id="menu" style="width: 200px; height: 100px; background-color: brown;">
+    <p>this is the menu content</p>
+ </div>
+ <button id="slideup">click me</button>
+ <button id="slidedown">click me</button>
+ <button id="slidetoggle">click me</button>
+</body>
+
+</html>
