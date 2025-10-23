@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mouse Leave Event</title>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"
+        integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo="
+        crossorigin="anonymous"></script>
+
+    <script>
+        $(document).ready(function() {
+            $("#box").mouseleave(function() {
+                $(this).css("background-color", "lightcoral");
+            });
+        });
+    </script>
+</head>
+<body>
+    <h2>Mouse Leave</h2>
+    <div id="box" style="width:150px; height:120px; background-color:rgb(21, 216, 125);">
+        Move mouse away!
+    </div>
+</body>
+</html>
